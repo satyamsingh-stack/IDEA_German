@@ -12,8 +12,8 @@ export const PrivacyPolicyPage = () => {
           <h2 className="text-xl font-bold text-[#1a2744] mb-2">1. Responsible Entity</h2>
           <p className="text-black font-medium">Switzerland</p>
           <p className="text-black">IDEA Institute</p>
-          <p className="text-black">Missionsstrasse 24</p>
-          <p className="text-black">4055 Basel</p>
+          <p className="text-black">K024 Klybeckstrasse 177</p>
+          <p className="text-black">4057 Basel</p>
           <p className="text-black">Switzerland</p>
           <p className="text-black">
             Email: <a href="mailto:info@ideainstitute.ch" className="text-brand-orange hover:underline">info@ideainstitute.ch</a>
