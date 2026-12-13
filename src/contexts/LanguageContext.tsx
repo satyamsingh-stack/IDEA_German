@@ -881,12 +881,12 @@ const translations: Translation = {
      en: 'IDEA Institute'
    },
    'contact.switzerlandStreet': {
-     de: 'Missionsstrasse 24',
-     en: 'Missionsstrasse 24'
+     de: 'K024 Klybeckstrasse 177',
+     en: 'K024 Klybeckstrasse 177'
    },
    'contact.switzerlandPostal': {
-     de: '4055 Basel',
-     en: '4055 Basel'
+     de: '4057 Basel',
+     en: '4057 Basel'
    },
    'contact.switzerlandCountry': {
      de: 'Schweiz',
@@ -1529,12 +1529,12 @@ const translations: Translation = {
     en: 'IDEA Institute'
   },
   'impressum.publisherStreet': {
-    de: 'Missionsstrasse 24',
-    en: 'Missionsstrasse 24'
+    de: 'K024 Klybeckstrasse 177',
+    en: 'K024 Klybeckstrasse 177'
   },
   'impressum.publisherPostal': {
-    de: '4055 Basel',
-    en: '4055 Basel'
+    de: '4057 Basel',
+    en: '4057 Basel'
   },
   'impressum.publisherCountry': {
     de: 'Schweiz',
